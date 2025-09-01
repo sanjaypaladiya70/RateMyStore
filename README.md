@@ -13,7 +13,8 @@ This project was built as part of an internship assignment.
 **Backend**  
 - Node.js + Express.js (TypeScript)  
 - PostgreSQL (database)  
-- JWT Authentication + Role-based access  
+- JWT Authentication + Role-based access
+- DB Connection: pg (node-postgres client)
 
 ---
 
